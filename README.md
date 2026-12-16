@@ -19,9 +19,7 @@ Gitea · Forgejo · GitLab Omnibus · gitolite · git-daemon · cgit — permiss
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Audit Git server configurations only on hosts you
-> own or are permitted to assess. OGitSrv is read-only and never connects to a
-> running server.
+> ⚠️ **AUTHORISED USE ONLY** — Audit Git server configurations only on hosts you own or are permitted to assess. OGitSrv is read-only and never connects to a running server. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -54,6 +52,12 @@ hardened template, and emits SARIF for CI — without ever touching a live serve
 - **CWE + MITRE ATT&CK** mapping, score, A–F grade, hardened templates
 - Export: **TXT · Markdown · JSON · CSV · SARIF**
 - Interactive menu TUI and a full non-interactive CLI, `--demo` self-test
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
