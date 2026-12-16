@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OGitSrv
+GenericName=Self-Hosted Git Server Auditor
+Comment=Self-hosted Git server config auditor — Gitea, Forgejo, GitLab Omnibus, gitolite, git-daemon, cgit; CWE/ATT&CK, A–F grade, hardened templates & SARIF
+Exec=x-terminal-emulator -e bash -c "OGitSrv; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=OGitSrv;owlsec;git;gitea;forgejo;gitlab;gitolite;cgit;audit;
+StartupNotify=true

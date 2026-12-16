@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OGitSrv runtime config / output
+/OGitSrv/
+
+# compiled binary
+OGitSrv
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
